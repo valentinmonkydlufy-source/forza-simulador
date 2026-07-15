@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111111" />
+  <title>FORZA | Simulador de Ascenso PNP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <button class="brand" data-go="inicio" aria-label="Ir al inicio">
+      <img src="assets/logo-forza.png" alt="Logo FORZA" />
+      <span>
+        <strong>FORZA</strong>
+        <small>Simulador de Ascenso PNP</small>
+      </span>
+    </button>
+
+    <nav class="desktop-nav">
+      <button data-go="inicio">Inicio</button>
+      <button data-go="planes">Planes</button>
+      <button data-go="ayuda">Ayuda</button>
+    </nav>
+
+    <div class="header-actions">
+      <button class="btn ghost" id="btnLoginHeader">Ingresar</button>
+      <button class="btn gold" id="btnRegisterHeader">Crear cuenta</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- INICIO -->
+    <section class="view active" id="view-inicio">
+      <div class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">Preparación independiente • Promoción 2027</span>
+          <h1>Prepárate con fuerza para tu próximo ascenso</h1>
+          <p>
+            Practica con el banco de preguntas organizado por materias,
+            realiza simulacros cronometrados y revisa tu rendimiento desde PC o celular.
+          </p>
+
+          <div class="hero-points">
+            <div><b>1,500</b><span>preguntas</span></div>
+            <div><b>22</b><span>materias</span></div>
+            <div><b>100</b><span>preguntas por simulacro</span></div>
+            <div><b>120 min</b><span>duración oficial</span></div>
+          </div>
+
+          <div class="hero-buttons">
+            <button class="btn gold large" id="btnStartHero">Comenzar ahora</button>
+            <button class="btn outline large" data-go="planes">Ver planes</button>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <img src="assets/logo-forza.png" alt="León dorado FORZA" class="hero-logo"/>
+          <h2>Simulación oficial</h2>
+          <div class="exam-spec">
+            <span>100 preguntas</span>
+            <span>5 alternativas</span>
+            <span>2 horas</span>
+            <span>Nota mínima: 65</span>
+          </div>
+          <button class="btn dark full" id="btnDemo">Ingresar como usuario demo</button>
+          <small>Acceso demostrativo para evaluar el prototipo.</small>
+        </div>
+      </div>
+
+      <section class="section">
+        <div class="section-title">
+          <span>¿Qué incluye FORZA?</span>
+          <h2>Entrenamiento enfocado en resultados</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="card feature">
+            <div class="icon">01</div>
+            <h3>Simulacros cronometrados</h3>
+            <p>Exámenes aleatorios con configuración similar al proceso oficial.</p>
+          </article>
+          <article class="card feature">
+            <div class="icon">02</div>
+            <h3>Práctica por materia</h3>
+            <p>Selecciona una materia y refuerza exactamente donde más lo necesitas.</p>
+          </article>
+          <article class="card feature">
+            <div class="icon">03</div>
+            <h3>Revisión de respuestas</h3>
+            <p>Consulta la alternativa correcta y la ubicación normativa correspondiente.</p>
+          </article>
+          <article class="card feature">
+            <div class="icon">04</div>
+            <h3>Historial y estadísticas</h3>
+            <p>Controla tus intentos, puntajes y materias con menor rendimiento.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="disclaimer">
+        <strong>Plataforma educativa independiente.</strong>
+        <span>No pertenece ni está afiliada a la Policía Nacional del Perú.</span>
+      </section>
+    </section>
+
+    <!-- PLANES -->
+    <section class="view" id="view-planes">
+      <div class="page-head">
+        <span class="eyebrow">Accesos</span>
+        <h1>Elige tu plan de preparación</h1>
+        <p>Para el prototipo, los pagos se simulan y la activación se realiza localmente.</p>
+      </div>
+      <div class="pricing-grid">
+        <article class="card pricing">
+          <span class="plan-label">Inicio</span>
+          <h3>7 días</h3>
+          <div class="price">S/ 9.90</div>
+          <ul>
+            <li>Simulacros ilimitados</li>
+            <li>Práctica por materia</li>
+            <li>Historial básico</li>
+          </ul>
+          <button class="btn outline full buy-plan" data-plan="7 días">Elegir plan</button>
+        </article>
+        <article class="card pricing featured">
+          <span class="plan-label">Más elegido</span>
+          <h3>30 días</h3>
+          <div class="price">S/ 29.90</div>
+          <ul>
+            <li>Todo el banco de preguntas</li>
+            <li>Resultados y revisión</li>
+            <li>Acceso en 2 dispositivos</li>
+          </ul>
+          <button class="btn gold full buy-plan" data-plan="30 días">Elegir plan</button>
+        </article>
+        <article class="card pricing">
+          <span class="plan-label">Intensivo</span>
+          <h3>90 días</h3>
+          <div class="price">S/ 59.90</div>
+          <ul>
+            <li>Acceso completo</li>
+            <li>Seguimiento extendido</li>
+            <li>Renovación preferente</li>
+          </ul>
+          <button class="btn outline full buy-plan" data-plan="90 días">Elegir plan</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- AYUDA -->
+    <section class="view" id="view-ayuda">
+      <div class="page-head">
+        <span class="eyebrow">Soporte</span>
+        <h1>Preguntas frecuentes</h1>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>¿Funciona en celular?</summary>
+          <p>Sí. El diseño se adapta automáticamente a celulares, tablets y computadoras.</p>
+        </details>
+        <details>
+          <summary>¿Los resultados se guardan?</summary>
+          <p>En este prototipo se almacenan en el navegador mediante localStorage.</p>
+        </details>
+        <details>
+          <summary>¿Este sistema es oficial?</summary>
+          <p>No. FORZA es una plataforma educativa independiente de preparación.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- AUTH -->
+    <section class="view" id="view-auth">
+      <div class="auth-shell">
+        <div class="auth-brand">
+          <img src="assets/logo-forza.png" alt="FORZA"/>
+          <h2>Entrena. Evalúate. Asciende.</h2>
+          <p>Accede a tus simulacros, prácticas y resultados.</p>
+        </div>
+
+        <div class="card auth-card">
+          <div class="tabs">
+            <button class="tab active" data-auth-tab="login">Ingresar</button>
+            <button class="tab" data-auth-tab="register">Registrarme</button>
+          </div>
+
+          <form id="loginForm" class="auth-form active">
+            <label>Correo electrónico
+              <input type="email" id="loginEmail" placeholder="usuario@correo.com" required />
+            </label>
+            <label>Contraseña
+              <input type="password" id="loginPassword" placeholder="••••••••" required />
+            </label>
+            <button class="btn gold full" type="submit">Ingresar</button>
+            <button class="btn ghost full" type="button" id="btnDemoAuth">Usar cuenta demo</button>
+            <small>Demo: demo@forza.pe / forza2027</small>
+          </form>
+
+          <form id="registerForm" class="auth-form">
+            <label>Nombre completo
+              <input type="text" id="registerName" required />
+            </label>
+            <label>Correo electrónico
+              <input type="email" id="registerEmail" required />
+            </label>
+            <label>Celular
+              <input type="tel" id="registerPhone" required />
+            </label>
+            <label>Contraseña
+              <input type="password" id="registerPassword" minlength="6" required />
+            </label>
+            <label class="check">
+              <input type="checkbox" required />
+              <span>Acepto los términos y la política de privacidad.</span>
+            </label>
+            <button class="btn gold full" type="submit">Crear cuenta</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- DASHBOARD -->
+    <section class="view" id="view-dashboard">
+      <div class="dashboard-head">
+        <div>
+          <span class="eyebrow">Panel del estudiante</span>
+          <h1 id="welcomeTitle">Bienvenido a FORZA</h1>
+          <p id="subscriptionText">Plan demo activo</p>
+        </div>
+        <button class="btn ghost" id="btnLogout">Cerrar sesión</button>
+      </div>
+
+      <div class="stats-grid">
+        <article class="card stat">
+          <span>Último puntaje</span>
+          <strong id="lastScore">—</strong>
+          <small>de 100 puntos</small>
+        </article>
+        <article class="card stat">
+          <span>Simulacros</span>
+          <strong id="attemptCount">0</strong>
+          <small>intentos realizados</small>
+        </article>
+        <article class="card stat">
+          <span>Mejor resultado</span>
+          <strong id="bestScore">—</strong>
+          <small>puntaje máximo</small>
+        </article>
+        <article class="card stat">
+          <span>Estado</span>
+          <strong class="active-text">ACTIVO</strong>
+          <small>acceso disponible</small>
+        </article>
+      </div>
+
+      <div class="dashboard-grid">
+        <article class="card action-card">
+          <span class="badge">Modo oficial</span>
+          <h2>Simulacro completo</h2>
+          <p>100 preguntas aleatorias, 120 minutos y nota mínima de 65.</p>
+          <button class="btn gold full" id="btnOfficialExam">Comenzar simulacro</button>
+        </article>
+
+        <article class="card action-card">
+          <span class="badge muted">Entrenamiento</span>
+          <h2>Práctica por materia</h2>
+          <p>Selecciona una materia y la cantidad de preguntas.</p>
+          <button class="btn outline full" id="btnPractice">Configurar práctica</button>
+        </article>
+
+        <article class="card history-card">
+          <h2>Últimos intentos</h2>
+          <div id="historyList" class="history-list">
+            <p class="empty">Todavía no tienes intentos guardados.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONFIG -->
+    <section class="view" id="view-config">
+      <div class="page-head compact">
+        <button class="back-link" data-go="dashboard">← Volver al panel</button>
+        <span class="eyebrow">Configurar práctica</span>
+        <h1>Selecciona tu entrenamiento</h1>
+      </div>
+
+      <div class="card config-card">
+        <label>Materia
+          <select id="subjectSelect"></select>
+        </label>
+        <label>Cantidad de preguntas
+          <select id="questionCountSelect">
+            <option value="10">10 preguntas</option>
+            <option value="20">20 preguntas</option>
+            <option value="50">50 preguntas</option>
+            <option value="100">100 preguntas</option>
+          </select>
+        </label>
+        <label>Tiempo
+          <select id="timeSelect">
+            <option value="0">Sin límite</option>
+            <option value="30">30 minutos</option>
+            <option value="60">60 minutos</option>
+            <option value="120">120 minutos</option>
+          </select>
+        </label>
+        <button class="btn gold full" id="btnBeginPractice">Iniciar práctica</button>
+      </div>
+    </section>
+
+    <!-- EXAM -->
+    <section class="view" id="view-exam">
+      <div class="exam-layout">
+        <section class="exam-main">
+          <div class="exam-top">
+            <div>
+              <span id="examModeLabel">Simulacro</span>
+              <strong id="questionProgress">Pregunta 1 de 10</strong>
+            </div>
+            <div class="timer" id="timer">Sin límite</div>
+          </div>
+
+          <div class="progress-track">
+            <div id="progressBar"></div>
+          </div>
+
+          <article class="card question-card">
+            <span class="question-meta" id="questionSubject"></span>
+            <h2 id="questionText">Cargando pregunta...</h2>
+            <div id="optionsContainer" class="options"></div>
+          </article>
+
+          <div class="exam-controls">
+            <button class="btn ghost" id="btnPrev">Anterior</button>
+            <button class="btn outline" id="btnFlag">Marcar para revisar</button>
+            <button class="btn gold" id="btnNext">Siguiente</button>
+          </div>
+        </section>
+
+        <aside class="card exam-sidebar">
+          <h3>Navegación</h3>
+          <div id="questionNavigator" class="navigator"></div>
+          <div class="legend">
+            <span><i class="answered"></i>Respondida</span>
+            <span><i class="flagged"></i>Marcada</span>
+            <span><i></i>Pendiente</span>
+          </div>
+          <button class="btn dark full" id="btnFinish">Finalizar examen</button>
+        </aside>
+      </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section class="view" id="view-results">
+      <div class="results-shell">
+        <article class="card result-summary">
+          <span class="eyebrow">Resultado</span>
+          <div class="score-circle" id="scoreCircle">
+            <strong id="resultScore">0</strong>
+            <span>/ 100</span>
+          </div>
+          <h1 id="resultStatus">Resultado</h1>
+          <p id="resultMessage"></p>
+
+          <div class="result-stats">
+            <div><b id="correctCount">0</b><span>Correctas</span></div>
+            <div><b id="incorrectCount">0</b><span>Incorrectas</span></div>
+            <div><b id="blankCount">0</b><span>Sin responder</span></div>
+          </div>
+
+          <div class="result-actions">
+            <button class="btn gold" id="btnReview">Revisar respuestas</button>
+            <button class="btn outline" data-go="dashboard">Volver al panel</button>
+          </div>
+        </article>
+
+        <section id="reviewSection" class="review-section hidden">
+          <div class="section-title left">
+            <span>Revisión</span>
+            <h2>Detalle de respuestas</h2>
+          </div>
+          <div id="reviewList"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
